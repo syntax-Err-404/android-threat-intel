@@ -2,6 +2,9 @@
 
 A Python-based cybersecurity project built entirely on Android using Termux.
 
+## About
+- Android-based threat intelligence automation tool using Python and VirusTotal API
+
 ## Features
 - VirusTotal API integration
 - Hash-based malware analysis
