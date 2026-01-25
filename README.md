@@ -29,11 +29,4 @@ Supports scheduled batch scanning using Termux services.
 - JSON (machine-readable)
 - SOC-style console summaries
 
-## Skills Demonstrated
-- Threat Intelligence
-- API Integration
-- Secure Secret Handling
-- MITRE ATT&CK Mapping
-- Automation
-
 
