@@ -29,4 +29,11 @@ Supports scheduled batch scanning using Termux services.
 - JSON (machine-readable)
 - SOC-style console summaries
 
+## Why This Project Matters
 
+This project demonstrates:
+- Practical threat intelligence workflows
+- API integration and error handling
+- Security tooling built outside traditional desktops
+- Understanding of malware analysis concepts
+- Automation mindset for SOC and blue-team
